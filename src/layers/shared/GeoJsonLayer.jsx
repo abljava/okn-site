@@ -20,6 +20,27 @@ const transparentStyle = {
 const STROKE_REF_ZOOM = 16;
 const MIN_STROKE_WEIGHT = 0.75;
 
+const identifiedPhotoPaths = Object.keys(
+  import.meta.glob("../../../public/photo-identified/*.webp")
+);
+
+function imagesInFolder(folder, number) {
+  const fileNumber = String(number).replace(/В/g, "B");
+  const photos = [];
+  for (const path of identifiedPhotoPaths) {
+    const filename = path.split(/[/\\]/).pop();
+    const match = filename.match(/^(.*?)(?:_(\d+))?\.webp$/);
+    if (!match || match[1] !== fileNumber) continue;
+    photos.push({
+      order: match[2] ? Number(match[2]) : 0,
+      src: `${folder}/${filename}`,
+    });
+  }
+  photos.sort((a, b) => a.order - b.order);
+  if (photos.length) return photos.map((photo) => photo.src);
+  return [`${folder}/${fileNumber}.webp`];
+}
+
 function strokeForZoom(baseWeight, zoom) {
   if (zoom >= STROKE_REF_ZOOM) return baseWeight;
   return Math.max(MIN_STROKE_WEIGHT, baseWeight * 2 ** (zoom - STROKE_REF_ZOOM));
@@ -52,7 +73,7 @@ export default function GeoJsonLayer({
         const extra = featureProps?.[feature.properties?.fid];
         const properties = { ...feature.properties, ...extra };
         if (folder && properties.number && !properties.image) {
-          properties.image = [`${folder}/${properties.number}.webp`];
+          properties.image = imagesInFolder(folder, properties.number);
         }
         if (!extra && properties === feature.properties) return feature;
         return { ...feature, properties };

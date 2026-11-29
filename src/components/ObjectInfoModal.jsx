@@ -134,7 +134,7 @@ export default function ObjectInfoModal({
               <p className="min-h-[1.5em]">{description || "\u00a0"}</p>
               {historicPurpose ? (
                 <p className="mt-1 text-sm">
-                  Историческое назначение здания: {historicPurpose}
+                  Историческое значение: {historicPurpose}
                 </p>
               ) : null}
             </>
