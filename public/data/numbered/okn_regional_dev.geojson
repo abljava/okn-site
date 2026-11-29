@@ -252,7 +252,7 @@
         "SubClasses": null,
         "Linetype": null,
         "EntityHandle": null,
-        "Text": "473",
+        "Text": "474",
         "ogr_style": "PEN(c:#000000)",
         "font": null,
         "angle": null,
@@ -271,9 +271,12 @@
         "dy": null,
         "dy_u": null,
         "id": 435,
-        "number": "473",
+        "number": "474",
         "description": "Памятник рабочим Владивостокского судоремонтного завода, погибшим на фронтах Великой Отечественной войны",
-        "address": ""
+        "address": "",
+        "image": [
+          "/photo/474.webp"
+        ]
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -2123,10 +2126,13 @@
         "dx_u": null,
         "dy": null,
         "dy_u": null,
-        "id": 435,
+        "id": 436,
         "number": "473",
-        "description": "Памятник рабочим Владивостокского судоремонтного завода, погибшим на фронтах Великой Отечественной войны",
-        "address": ""
+        "description": "Городской дом",
+        "address": "ул. Светланская, 38/40",
+        "image": [
+          "/photo/473.webp"
+        ]
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -10287,10 +10293,13 @@
         "dx_u": null,
         "dy": null,
         "dy_u": null,
-        "id": 435,
+        "id": 436,
         "number": "473",
-        "description": "Памятник рабочим Владивостокского судоремонтного завода, погибшим на фронтах Великой Отечественной войны",
-        "address": ""
+        "description": "Городской дом",
+        "address": "ул. Светланская, 38/40",
+        "image": [
+          "/photo/473.webp"
+        ]
       },
       "geometry": {
         "type": "MultiPolygon",
