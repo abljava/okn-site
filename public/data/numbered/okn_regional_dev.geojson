@@ -6911,7 +6911,10 @@
         "id": 315,
         "number": "344",
         "description": "Жилой дом",
-        "address": "ул. Светланская, 131, стр.2"
+        "address": "ул. Светланская, 131, стр.2",
+        "image": [
+          "/photo/344.webp"
+        ]
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -7087,7 +7090,10 @@
         "id": 316,
         "number": "345",
         "description": "Жилой дом",
-        "address": "ул. Светланская, 131"
+        "address": "ул. Светланская, 131",
+        "image": [
+          "/photo/345.webp"
+        ]
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -14295,9 +14301,13 @@
         "id": 210,
         "number": "239",
         "description": "\"Ансамбль деловых и жилых домов братьев Синкевича и Фихмана \"",
-        "address": "ул. Пушкинская, 33 и 35",
+        "address": "ул. Пушкинская, 33а и ул. Пушкинская, 33/1",
         "image": [
-          "/photo-dev/okn/239.webp"
+          "/photo/239.webp",
+          "/photo/239_2.webp",
+          "/photo/239_3.webp",
+          "/photo/239_4.webp",
+          "/photo/239_5.webp"
         ]
       },
       "geometry": {
@@ -38412,9 +38422,13 @@
         "id": 210,
         "number": "239",
         "description": "\"Ансамбль деловых и жилых домов братьев Синкевича и Фихмана \"",
-        "address": "ул. Пушкинская, 33 и 35",
+        "address": "ул. Пушкинская, 33а и ул. Пушкинская, 33/1",
         "image": [
-          "/photo-dev/okn/239.webp"
+          "/photo/239.webp",
+          "/photo/239_2.webp",
+          "/photo/239_3.webp",
+          "/photo/239_4.webp",
+          "/photo/239_5.webp"
         ]
       },
       "geometry": {
@@ -40544,7 +40558,7 @@
         "description": "Жилой дом",
         "address": "ул. Пушкинская, д. 35",
         "image": [
-          "/photo-dev/okn/238.webp"
+          "/photo/238.webp"
         ]
       },
       "geometry": {
@@ -40741,7 +40755,7 @@
         "description": "Дом Синкевича.",
         "address": "ул. Пушкинская, 33 (стр. 1,2,3,4)",
         "image": [
-          "/photo-dev/okn/237.webp"
+          "/photo/237.webp"
         ]
       },
       "geometry": {
@@ -40912,9 +40926,13 @@
         "id": 210,
         "number": "239",
         "description": "\"Ансамбль деловых и жилых домов братьев Синкевича и Фихмана \"",
-        "address": "ул. Пушкинская, 33 и 35",
+        "address": "ул. Пушкинская, 33а и ул. Пушкинская, 33/1",
         "image": [
-          "/photo-dev/okn/239.webp"
+          "/photo/239.webp",
+          "/photo/239_2.webp",
+          "/photo/239_3.webp",
+          "/photo/239_4.webp",
+          "/photo/239_5.webp"
         ]
       },
       "geometry": {
