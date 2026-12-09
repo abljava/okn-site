@@ -29545,7 +29545,10 @@
         "id": 323,
         "number": "352",
         "description": "Многоквартирный жилой дом",
-        "address": "ул. Светланская, 205"
+        "address": "ул. Светланская, 205",
+        "image": [
+          "/photo/352.webp"
+        ]
       },
       "geometry": {
         "type": "MultiPolygon",
